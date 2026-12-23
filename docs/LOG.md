@@ -14,6 +14,6 @@ Dated entries, newest at the bottom. For each model run, record: git commit hash
 
 **Next steps**
 
-- Verify the GBR4 domain bounds from the dataset's lat/lon coordinates, and confirm the reef sits inside them.
+- Confirm the reef's outer cells sit inside the GBR4 grid edge (bounding box check passed).
 - Select the November–January year using NOAA Coral Reef Watch and IBTrACS.
 - Check the Delft3D-FM and OceanParcels installs available on Gadi.

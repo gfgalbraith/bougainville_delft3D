@@ -16,7 +16,7 @@ This document describes the method in enough detail to reproduce the study. It i
 
 ## 3. Forcing
 
-- Parent / boundary data: eReefs GBR4 (4 km), per the [CSIRO GBR4 documentation](https://research.csiro.au/ereefs/models/model-outputs/gbr4/). Coverage of the reef is reported by the project lead; the domain bounds still need to be checked against the dataset's lat/lon coordinates before use.
+- Parent / boundary data: eReefs GBR4 2.0 (4 km), per the [CSIRO GBR4 documentation](https://research.csiro.au/ereefs/models/model-outputs/gbr4/). Local copy on NCI: `/g/data/fx3/gbr4_2.0/`. Domain bounds from the coordinate arrays of `gbr4_simple_2010-09.nc`: latitude -28.696 to -7.012, longitude 142.169 to 156.886. The reef centre (-15.50, 147.10) lies inside these bounds.
 - Tides: **TBD** (e.g. TPXO).
 - Winds and waves: **TBD**.
 
