@@ -9,8 +9,11 @@ Dated entries, newest at the bottom. For each model run, record: git commit hash
 - Set up the GitHub repository and connected both the Mac and Gadi via SSH keys.
 - Created the repository structure and starter docs.
 
+- Corrected the study site to the northern Coral Sea (centre approximately 15.50°S, 147.10°E). An earlier draft placed it near 155°E in error.
+- eReefs GBR4 documented as the parent model. Domain bounds not yet verified against the data.
+
 **Next steps**
 
-- Confirm eReefs GBR4 coverage of Bougainville, or identify a suitable parent domain.
+- Verify the GBR4 domain bounds from the dataset's lat/lon coordinates, and confirm the reef sits inside them.
 - Select the November–January year using NOAA Coral Reef Watch and IBTrACS.
 - Check the Delft3D-FM and OceanParcels installs available on Gadi.

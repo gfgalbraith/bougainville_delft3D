@@ -4,7 +4,7 @@ This document describes the method in enough detail to reproduce the study. It i
 
 ## 1. Study site
 
-- Bougainville Reef, Coral Sea (approximately 155°E, 15°S; coordinates to be confirmed against the reef outline).
+- Bougainville Reef, northern Coral Sea (centre approximately 15.50°S, 147.10°E).
 - Depth classes for connectivity: shallow reef (<30 m) and deep/mesophotic (>30 m).
 
 ## 2. Modelling approach
@@ -16,7 +16,7 @@ This document describes the method in enough detail to reproduce the study. It i
 
 ## 3. Forcing
 
-- Parent / boundary data: **TBD** (eReefs GBR4 coverage of Bougainville to be confirmed; otherwise a regional Coral Sea or global ocean product).
+- Parent / boundary data: eReefs GBR4 (4 km), per the [CSIRO GBR4 documentation](https://research.csiro.au/ereefs/models/model-outputs/gbr4/). Coverage of the reef is reported by the project lead; the domain bounds still need to be checked against the dataset's lat/lon coordinates before use.
 - Tides: **TBD** (e.g. TPXO).
 - Winds and waves: **TBD**.
 
