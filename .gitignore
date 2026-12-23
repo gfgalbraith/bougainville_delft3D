@@ -1,0 +1,33 @@
+# Large data and model outputs live on /g/data or /scratch, not in git
+*.nc
+*.nc4
+*.dsm
+*.grd
+*.nc.gz
+*.zip
+*.tar
+*.tar.gz
+data/
+forcing/
+outputs/
+runs/
+logs/
+
+# Delft3D / FM run artefacts
+*.dia
+*.dat
+*.map
+*.his
+*.mdu.bak
+tr_*
+restart/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# OS and editor
+.DS_Store
+.vscode/
